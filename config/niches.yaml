@@ -1,0 +1,41 @@
+# Each niche is used as the search query against every enabled source.
+niches:
+  - "ADHD interventions adults"
+  - "cognitive behavioral therapy anxiety"
+  - "freelancing business models"
+  - "personal finance budgeting"
+  - "homeschooling curriculum design"
+  - "neurodivergent education strategies"
+  - "habit formation psychology"
+  - "productivity systems knowledge work"
+  - "digital marketing strategy"
+  - "email marketing effectiveness"
+  - "self-publishing market analysis"
+  - "low content book publishing"
+  - "digital product marketplaces"
+  - "Notion productivity systems"
+  - "meal planning nutrition"
+  - "exercise programming strength"
+  - "mindfulness meditation outcomes"
+  - "sleep optimization"
+  - "second language acquisition methods"
+  - "study skills self-regulated learning"
+  - "financial independence retirement"
+  - "cryptocurrency market dynamics"
+  - "real estate investment analysis"
+  - "career development coaching"
+  - "mental health self-help interventions"
+
+# Sources to query. Comment out any you don't want.
+sources:
+  - arxiv
+  - europepmc
+  - openalex
+  - doaj
+  - internetarchive
+  - gutenberg
+  # - core            # requires CORE_API_KEY env var (free key at core.ac.uk)
+  # - pmcoa           # slower, PMC Open Access subset
+
+# How many PDFs to keep per niche.
+per_niche: 100
